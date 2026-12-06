@@ -15,9 +15,9 @@ struct node
         return time>other.time;
     }
 };
+vector<int>ans[N];
 signed main()
 {
-    vector<int>ans[N];
     int n,m;
     cin>>n>>m;
     for(int i=1;i<=m;i++)

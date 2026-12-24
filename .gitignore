@@ -6,4 +6,5 @@
 *.in
 *.out
 *.cph/
-tasks.json
+*.json
+*.gitignore
